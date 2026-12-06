@@ -438,7 +438,7 @@ html.intro .hero__actions{animation:in-left 1.2s cubic-bezier(.2,.7,.2,1) 7.05s 
 html.intro .hero__note{animation:in-left 1.2s cubic-bezier(.2,.7,.2,1) 7.3s both}
 html.intro .hero .phone{animation:in-slide 1.6s cubic-bezier(.2,.7,.2,1) 6.5s both}
 html.intro .fold .strip{animation:in-fade 1.1s ease 7.6s both}
-html.intro.skip *{animation-delay:0s!important;animation-duration:.35s!important}
+html.intro.skip .hdr__nav,html.intro.skip .hdr__cta,html.intro.skip .hero__text .lk,html.intro.skip .hero h1,html.intro.skip .hero__lede,html.intro.skip .hero__actions,html.intro.skip .hero__note,html.intro.skip .hero .phone,html.intro.skip .fold .strip,html.intro.skip .hero__lede::after{animation:none!important}
 /* scam strip */
 .strip{background:var(--char);color:var(--cream);border-top:1px solid #000}
 .strip__row{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(12px,2vw,28px);padding-block:clamp(10px,2.2svh,22px);overflow:hidden}
@@ -728,7 +728,7 @@ fieldset.field{border:0;margin:0;padding:0}
       <a href="#how">How it helps</a>
       <a href="#plans">Plans</a>
       <a href="#faq">FAQ</a>
-      <a href="#">Report a scam</a>
+      <a href="#report">Report a scam</a>
       <a href="https://sampluz.com/" data-local="index.html" target="_blank" rel="noopener"><x-t>SamPluz<sup class="tm">&trade;</sup></x-t></a>
     </nav>
     <a class="btn btn--orange hdr__cta" href="#join">Join the waitlist</a>
